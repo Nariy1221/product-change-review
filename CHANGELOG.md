@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.2 (unreleased)
+## 0.1.2 — 2026-12-07
 
 Ground ambiguous requests in concrete outcomes and existing decisions. The guidance distinguishes delegated choices from business rules that need clarification and includes a worked returns example.
 
