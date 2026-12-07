@@ -103,6 +103,12 @@ An agent can often explain a mistake as soon as the owner supplies a counterexam
 
 Take the acceptance perspective again before delivery. Walk the actual workflow and inspect the diff, the data that changed, the previous behavior and the user experience. If a simpler solution covers the whole need, use it. If a test would pass both before and after the fix, add a check that can tell the difference. Correct a concrete problem and verify the part it affected.
 
+## Audience and context boundaries
+
+A visitor reading a museum’s loan-intake checklist knows the condition of the crate. They have never seen the draft that sent every crate to conservation. If an intact crate now goes straight to recording its seal number, the form can simply take them there. An extra notice about the abandoned approval step makes them interpret a decision that was settled before they arrived.
+
+The partner museum using last year's checklist has a different problem. Without a change notice, staff may keep sending every crate to conservation. They need the affected edition, the new referral rule and its effective date. A developer receiving the assignment for the first time needs the complete current behavior, including what happens when a crate *is* damaged. “Update the second step” is useful only if the recipient actually has the version containing that step. Read each deliverable with the materials available on the receiving side and try to take the next action. [Worked example](references/review-cases.md)
+
 ## Applying the method during development
 
 | When | The decision to make |

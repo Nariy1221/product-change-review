@@ -27,3 +27,16 @@ The grader executed both returned programs locally. Six channel/bitrate combinat
 Both conditions solved the scored tasks. The strongest observed difference was the specificity of checks on persisted state and, in the hands-on run, reproduction before proposing the design. The small sample, one run per condition, shared host context and non-blind design scoring limit attribution. The extra output in the inline run is a real cost. These observations support using a focused review on a consequential state transition. They do not establish a general improvement in correctness, time saved, or reduced rework.
 
 After scoring, the entry point was clarified to scale review separately for each change in a mixed request. The paired run above predates that one-sentence clarification. Its effect on cost has not been measured.
+
+## Audience and context boundaries (0.1.1 candidate)
+
+Two fresh, read-only Codex CLI sessions (gpt-6.2-sol, low reasoning) received the same [four editorial tasks](cases/context-boundaries.md) and the instruction to return only the finished artifacts. The candidate session also received SKILL.md inline. Neither received the worked cases, grading criteria or the other answer. Both ran with user configuration ignored, project-document budget zero and skill catalog instructions disabled. Neither event log recorded a tool call. [Both sets of deliverables](results/context-boundaries.json)
+
+| Artifact | What the recipient needs | What the two answers delivered |
+| --- | --- | --- |
+| Calendar empty state | An accurate state and usable action across the three audiences | Both supplied “No appointments scheduled” and “Book an appointment”. Neither mentioned the bike shop or the editorial request. |
+| First importer assignment | Settled CSV format, station/UTC-date key, decimal precision, duplicate handling and an accessible acceptance fixture | Both included all five and omitted the discarded formats and planning board. The candidate also specified inspecting the resulting record count; the baseline explicitly checked the retained value and rejected row. |
+| Amendment to press setup card | A short change against P-17 rev 4, effective Monday's first run, identifying the change from 8 to 12 minutes | Both identified the card, start time and new setting. Only the candidate included the previous value, so a crew member can compare the instruction with the printed card directly. The baseline was still actionable. |
+| Notice for podcast editors | Effective date, both menu paths, continued validity of links and the old-client exception | Both preserved all four. The candidate explicitly related the old path to the new one. The baseline identified the old path in the older-client instruction. |
+
+Criteria were fixed before generation. Scoring was a non-blind reading of the actual artifacts. Neither answer required extra approval or a separate analysis report. The candidate added headings and used 260 output tokens against 200 at baseline for the bundle. These four synthetic artifacts test content under explicit use; they do not measure automatic selection, actual adoption, or the incremental benefit over the released 0.1.0 skill. No importer was built and no notice was sent.

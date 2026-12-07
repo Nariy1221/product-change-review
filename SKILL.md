@@ -1,6 +1,6 @@
 ---
 name: product-change-review
-description: Review product changes from request through acceptance. Use when designing or changing a user workflow, fixing a business defect, or reviewing whether a proposed implementation solves the user's actual problem and preserves established behavior.
+description: Review product changes from request through acceptance. Use when designing a user workflow, fixing a business defect, checking established behavior, or preparing a document, requirement, prompt or handoff that must work in its recipient's context.
 license: MIT
 ---
 
@@ -24,9 +24,15 @@ Before choosing the patch, fix a discriminating acceptance example: given the re
 
 Try removing the mistaken dependency, merging paths, reusing a working capability, or moving an existing decision to the event where evidence becomes available. Add a concept, field, endpoint, control or manual step only when you can name the unmet need it serves. Compare the total cost to users and maintainers, including failure recovery. A smaller diff that leaves two competing workflows can cost more.
 
-Fix the producer of an invalid fact. Trace any already-persisted damage separately. Check direct consumers and preserve their legitimate behavior. Keep development instructions and the history of the correction out of user-facing content unless the reader needs them to act.
+Fix the producer of an invalid fact. Trace any already-persisted damage separately. Check direct consumers and preserve their legitimate behavior.
+
+Design for the recipient's actual task. Turn an author's instruction into the property it asks for: simplify the interaction, use familiar language, or make a schema usable by its consumer. For each explanation, control or exception left over from revision, ask what decision, action or obligation it still supports. An unsent draft can present the settled result directly. Preserve contracts, audit facts, migration steps and published changes wherever someone relies on them.
+
+For a handoff, establish what the person, agent or system already received and which versioned sources it can access. A planned message supplies no context yet. On first delivery, integrate the goal, applicable decisions, constraints and completion condition; include essential facts inline if a reference is unavailable. When the recipient already has the applicable baseline, identify it and send the actionable delta.
 
 ## Before delivery
+
+Read the final artifact using only what its recipient has. Try the next action or resolve each reference from that starting point. Supply missing context, remove stale instructions and check that promised behavior is present in the result. For an update to something already in use, retain the old-to-new mapping and timing people need to adapt.
 
 Run the acceptance example through the original entry point. Compare before and after where possible. Inspect the resulting records as well as the screen or response. Exercise a negative case when it can expose a plausible failure. A hidden row can still affect a total, a credential can exist before a connection works, and a screenshot can look right while the operator still has to make an unnecessary choice.
 

@@ -1,5 +1,11 @@
 # Worked decisions
 
+## A checklist that has never left the editor
+
+A museum is drafting a loan-intake checklist for visiting registrars. Early drafts routed every crate to conservation. The agreed workflow sends only damaged crates there. An instruction to “keep routine intake simple” belongs in the interaction: an intact crate goes straight to recording its seal number; finding damage opens the photograph and referral steps. A note about the abandoned approval route gives a first-time visitor a procedure to unlearn.
+
+The same decision reaches different recipients differently. A developer joining in a fresh session needs both routes, the seal-number requirement and an acceptance example for each condition. A reference to “the exception above” in an unsent draft leaves them guessing. A partner already using intake guide 2.1 needs a short amendment identifying the changed referral rule and when it takes effect. Signed intake records still describe what happened under the rule in force at the time.
+
 ## A software update that arrives too late
 
 A technician hand-carries every build to a terminal. The backlog includes both remote updates and a new enrollment wizard. Shipping the wizard first means hand-carrying it and every correction to it. If signed releases are already available and enrollment is irrelevant to receiving them, make the existing updater reachable first. Keep signature verification and release eligibility intact. Exercise the same release on enrolled and unenrolled terminals, including a rejected invalid package. Counting two working update buttons would miss the extra workflow.
