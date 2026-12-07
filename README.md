@@ -41,6 +41,8 @@ A user might be reporting a problem, suggesting a solution or giving an example.
 
 The first row also tells us something about delivery order. If the activation workflow still needs work, shipping the updater first makes the next correction available remotely. The same feature list delivered in reverse order means carrying every intermediate build to the device.
 
+“The returns screen is too complicated” could lead an agent to remove half its fields. Watch a clerk use it and a different problem might emerge: they have the receipt in hand but must choose a refund policy the register already knows. An approved policy can settle that choice without another question. If the policy is silent about a gift with no receipt, the useful question is what the clerk should be able to give the customer in that case. The choice between store credit and a cash refund changes the transaction. The position of the receipt field can be tried and adjusted by the implementer. [Worked decision](references/review-cases.md)
+
 ## 2. Challenge the restriction behind the design
 
 An agent can easily take the existing architecture, workflow and historical implementation as givens. With “inactive devices cannot update” as a premise, a special branch for inactive devices looks like a natural fix. The terminal can update, and the team now owns two paths.

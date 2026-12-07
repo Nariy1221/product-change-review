@@ -10,7 +10,11 @@ Scale review to each change in a mixed request. For a local label or style chang
 
 ## Before changing anything
 
-Find the actor, the situation that prompted the request, and the outcome they need. Separate the reported problem, a suggested solution, and an illustrative example. Respect explicit product decisions. Check the order of delivery too: which change would make the next iteration cheaper or the next step possible? Proceed when the goal is clear. Ask only if a material business choice remains unresolved after checking the available evidence.
+Find the actor, what prompted the request now, and what should change for them. Separate symptoms, examples and suggested remedies from explicit requirements, including a mandated implementation. Use the user's words to test your interpretation. Keep confirmed constraints, evidence-backed inferences, open business choices and delegated implementation details distinct. Check the order of delivery too: which change would make the next iteration cheaper or the next step possible?
+
+Pursue another interpretation only if it would change someone's actions, scope, permissions, data or acceptance result. Check the nearest relevant decision, approved rule or baseline. Running code shows what happens today. A current request that conflicts with an approved rule needs the consequence surfaced before changing it. Where available, a stable personal preference can help interpret shorthand; the current explicit choice takes precedence. Keep a one-off correction scoped to that task.
+
+Act directly on clear requests and resolved questions. Make reversible implementation choices yourself; mention an assumption only when it affects the result. If a consequential choice remains, ask the smallest question that distinguishes the outcomes in an ordinary user's situation. If the goal is still forming, show what each choice would do and recommend one when the evidence supports it. Continue independent work and stop asking once the current decision is clear. For a formal decision, keep the original basis and resolution in its existing record.
 
 Trace one real path from the user's action to its visible and persisted effects. Open the relevant implementation and the closest accepted baseline (a decision, component, fixture, prototype, or prior release). Mark what must change, what must survive, and what lies outside the request. An accepted screen can remain intact when its backing rule changes. A demonstrated defect in an accepted design is grounds for a focused correction.
 
@@ -38,4 +42,4 @@ Run the acceptance example through the original entry point. Compare before and 
 
 Read the actual diff and walk the resulting user path as someone deciding whether to accept it. What grounded reason would they have to reject it? Check the original outcome, an avoidable step, a simpler complete fix, and any accepted behavior touched by the diff. Correct a concrete finding and rerun the check it affects. Report the evidence at its actual level (simulation, API, running product, user experience), plus any material gap.
 
-Consult [worked cases](references/review-cases.md) when the right decision depends on timing or ownership. Use [failure patterns](references/failure-patterns.md) when a plausible fix or passing test leaves the original complaint unexplained.
+Consult [worked cases](references/review-cases.md) when intent, timing or ownership changes the decision. Use [failure patterns](references/failure-patterns.md) when a plausible fix or passing test leaves the original complaint unexplained.

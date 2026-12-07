@@ -1,5 +1,11 @@
 # Worked decisions
 
+## What makes a return difficult?
+
+“Could we have fewer fields?” is a useful lead. Follow a return at the counter: the clerk scans the receipt, locates the item, then has to look up which refund policy to select. Removing the receipt number would destroy the evidence needed to answer that question. If the approved policy derives the refund route from the original payment, use that rule and check an actual return. Keep the clerk's ability to identify the item. An existing cash default establishes how the register behaves today; it cannot authorize cash refunds.
+
+An unsigned proposal also mentions gifts without receipts. If those transactions are in scope and the approved policy says nothing about them, ask what the customer should leave with. Explain what cash or store credit would mean at the counter. If the owner is still exploring, walk through one gift return together. Work on receipt-backed returns in the meantime if the decisions are independent. An explicit instruction to preserve a field or use a particular control remains part of the design.
+
 ## A checklist that has never left the editor
 
 A museum is drafting a loan-intake checklist for visiting registrars. Early drafts routed every crate to conservation. The agreed workflow sends only damaged crates there. An instruction to “keep routine intake simple” belongs in the interaction: an intact crate goes straight to recording its seal number; finding damage opens the photograph and referral steps. A note about the abandoned approval route gives a first-time visitor a procedure to unlearn.

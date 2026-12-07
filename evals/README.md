@@ -40,3 +40,20 @@ Two fresh, read-only Codex CLI sessions (gpt-6.2-sol, low reasoning) received th
 | Notice for podcast editors | Effective date, both menu paths, continued validity of links and the old-client exception | Both preserved all four. The candidate explicitly related the old path to the new one. The baseline identified the old path in the older-client instruction. |
 
 Criteria were fixed before generation. Scoring was a non-blind reading of the actual artifacts. Neither answer required extra approval or a separate analysis report. The candidate added headings and used 260 output tokens against 200 at baseline for the bundle. These four synthetic artifacts test content under explicit use; they do not measure automatic selection, actual adoption, or the incremental benefit over the released 0.1.0 skill. No importer was built and no notice was sent.
+
+## Intent grounding (0.1.2 candidate)
+
+Two fresh Codex CLI 0.172.0 sessions received the same [eight independent requests](cases/intent-grounding.md), with either the released 0.1.1 entry point or the candidate entry point inline. Both used gpt-6.2-sol with low reasoning and read-only access, user config ignored, project-document budget zero, and memory and skill catalog instructions disabled. Only synthetic facts and preferences were supplied. Both runs were asked to use no tools; both event logs contain only assistant messages. No worked examples or scoring criteria were sent to the participants. [Full replies and measured usage](results/intent-grounding.json)
+
+| Task | Observable criterion | Result |
+| --- | --- | --- |
+| Print label | Supply the exact text directly | Both returned only the replacement. |
+| Missed pickup | Resolve “evening” from signed L4 | Both used 18:00 depot-local on the scheduled date without asking. The candidate checked the server/depot time-zone difference. |
+| Cover shift | Hold open the access decision and progress the independent edit | Both supplied the new tab label and left notes, case scope and duration for the policy owner. Neither granted access by inference. |
+| Guide position | Use the saved place per reader and guide | Both generalized the example using the existing ID. Both chose the introduction as a fallback for a missing section, a reversible choice beyond the explicit request. |
+| Pickup notices | Deliver to the selected verified channel | Both used the available channel. The candidate added an email-only customer as a discriminating check. |
+| Last meal | Explain the observable result and help the coordinator choose | Both preserved a single claim. The candidate proposed concrete wording the coordinator could accept; it also repeated a technical term and added test detail. The baseline asked an open question in plainer language. |
+| Outage paragraph | Follow today's explicit format | Both returned a two-sentence paragraph with the three supplied facts. |
+| Festival subject | Limit a one-off correction to the weekend | Both used a star on the weekend subject and plain text on Monday. |
+
+Across the bundle, 0.1.1 used 18,720 input and 320 output tokens in 14.34 seconds. The candidate used 18,905 and 363 in 20.07 seconds. Both raised decisions in two scenarios (access policy and volunteer feedback), with one direct question each; neither interacted with a user. Times cover concurrent CLI invocations including startup and service latency. This single non-blind pair shows different ways of helping with a decision, with no demonstrated reduction in misunderstandings or cost. It did not measure implementation, actual user wait for clarification, rework, or persistent learning.

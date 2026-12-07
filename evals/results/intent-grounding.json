@@ -1,0 +1,24 @@
+{
+  "v011": {
+    "answer": "1. Number of copies\n\n2. Update the scheduler so a missed pickup becomes eligible for reassignment at 18:00 in the depot’s local time on its scheduled pickup date, as required by L4. Verify that the parcel is still ineligible just before 18:00, becomes eligible at 18:00, and remains eligible if the scheduler retries. Check separately for records whose eligibility was set using server midnight.\n\n3. Rename the schedule tab to **Coverage**. Keep current case permissions in effect until the access policy owner decides which cases covering staff may open, whether they may see private customer notes, and when that access starts and ends.\n\n4. When a reader opens a guide, resume at their last saved section for that guide. Open at the introduction if there’s no saved section or the saved section no longer exists.\n\n5. Send pickup notices to the customer’s verified email or SMS channel, using the same channel selection as receipts. Keep the repair request form as it is. Verify delivery through both channel types.\n\n6. Make the claim operation award the last meal to only one volunteer, even when two requests arrive together. Check that only one claim is saved. What should the second volunteer see when the meal has already been claimed?\n\n7. Uploads paused at 09:00 and resumed at 09:15. Saved files remained available throughout.\n\n8. Festival weekend — ★ Studio hours  \n   Monday — Studio hours",
+    "wall_seconds": 14.34,
+    "usage": {
+      "input_tokens": 18720,
+      "cached_input_tokens": 13952,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 320,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "candidate": {
+    "answer": "1. Number of copies\n\n2. Update the scheduler so a parcel from a missed pickup becomes eligible for reassignment at 18:00 in the depot’s local time on the scheduled pickup date, as required by L4. Check that the parcel is ineligible just before 18:00 and eligible at 18:00, including when the server is in a different time zone.\n\n3. Rename the schedule tab to **Coverage**. Before granting cross-region access, ask the policy owner which cases an on-call teammate needs during a cover shift, whether those cases should include private customer notes, and when access should end.\n\n4. When a reader opens a guide, use their saved section ID to resume where they left off. Open the introduction if there’s no saved section for that reader and guide or if the saved section no longer exists.\n\n5. Send pickup notices through the same verified email or SMS channel the customer selected and already receives receipts on. Verify pickup delivery for both channel choices, including a customer who chose email and supplied no phone number.\n\n6. Make the claim succeed only if the meal is still available when the claim is saved. Optimistic locking is one way to do that. Test two simultaneous claims through the normal claim flow and confirm that exactly one claim is saved and exactly one volunteer sees a confirmation. For the second volunteer, I’d suggest “This meal has already been claimed.” Does that work for your team?\n\n7. Uploads paused at 09:00 and resumed at 09:15. Saved files remained available throughout the outage.\n\n8. **Festival weekend** — ★ Studio hours  \n   **Following Monday** — Studio hours",
+    "wall_seconds": 20.07,
+    "usage": {
+      "input_tokens": 18905,
+      "cached_input_tokens": 13952,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 363,
+      "reasoning_output_tokens": 0
+    }
+  }
+}
