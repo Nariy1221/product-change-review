@@ -6,6 +6,8 @@ license: MIT
 
 # Product change review
 
+Scale review to each change in a mixed request. For a local label or style change, a quick scope comparison and a direct check can finish the job. Keep the reasoning internal unless a decision or gap matters to the user. For identity, permissions, cross-module state, irreversible facts or repeated failed fixes, inspect the relevant lifecycle and seek an independent review when available. Otherwise take a fresh self-review pass from the original facts. Stop when the affected path and preservation claims have adequate evidence.
+
 ## Before changing anything
 
 Find the actor, the situation that prompted the request, and the outcome they need. Separate the reported problem, a suggested solution, and an illustrative example. Respect explicit product decisions. Check the order of delivery too: which change would make the next iteration cheaper or the next step possible? Proceed when the goal is clear. Ask only if a material business choice remains unresolved after checking the available evidence.
@@ -29,7 +31,5 @@ Fix the producer of an invalid fact. Trace any already-persisted damage separate
 Run the acceptance example through the original entry point. Compare before and after where possible. Inspect the resulting records as well as the screen or response. Exercise a negative case when it can expose a plausible failure. A hidden row can still affect a total, a credential can exist before a connection works, and a screenshot can look right while the operator still has to make an unnecessary choice.
 
 Read the actual diff and walk the resulting user path as someone deciding whether to accept it. What grounded reason would they have to reject it? Check the original outcome, an avoidable step, a simpler complete fix, and any accepted behavior touched by the diff. Correct a concrete finding and rerun the check it affects. Report the evidence at its actual level (simulation, API, running product, user experience), plus any material gap.
-
-Scale review to each change in a mixed request. For a local label or style change, a quick scope comparison and a direct check can finish the job. Keep the reasoning internal unless a decision or gap matters to the user. For identity, permissions, cross-module state, irreversible facts or repeated failed fixes, inspect the relevant lifecycle and seek an independent review when available. Otherwise take a fresh self-review pass from the original facts. Stop when the affected path and preservation claims have adequate evidence.
 
 Consult [worked cases](references/review-cases.md) when the right decision depends on timing or ownership. Use [failure patterns](references/failure-patterns.md) when a plausible fix or passing test leaves the original complaint unexplained.

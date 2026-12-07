@@ -2,11 +2,31 @@
 
 [简体中文](README.zh-CN.md)
 
+Six problems recur when teams use AI agents to develop a product over time.
+
+- Users inherit decisions the system has enough information to make.
+- A restriction that could be removed acquires its own workflow and branches.
+- A fix clears the symptom while leaving its cause in place.
+- A feature change undoes a previously accepted design.
+- Tests follow the implementation, leaving the business goal without an independent check.
+- The agent questions the design only after the product owner points out the mistake.
+
 Similar problems turn up in attendance systems, payroll, people pickers and device registries. An attendance screen gets a cleaner layout, but somebody still has to confirm facts the system already knows. A terminal can finally receive updates before activation, but now there is a separate update workflow to maintain. Duplicate devices disappear from a list while the history of one physical machine remains split across two records.
 
 All three changes can pass their tests. The selector works, the special workflow completes, and the filtered list matches expectations. The tests follow the implementation the developer chose. Somewhere along the way, the original problem lost its acceptance criterion. Ask the agent “Why does the user have to choose?” or “Where did the original history go?” and it can often explain the failure immediately. It could have made that judgment before implementation.
 
 Standing project instructions cover engineering constraints. Architects work on the domain model, designers work on the interaction, and reviewers check the code. One question runs through all of those responsibilities: **by the time the change reaches the user, are we still solving the problem they raised?** An instruction in AGENTS.md to avoid unnecessary complexity leaves open which restriction can be removed and which button asks the user to make a decision the system could make. This skill brings those questions into the decisions made during design, implementation and acceptance.
+
+| Role or tool | Primary responsibility |
+| --- | --- |
+| AGENTS.md | Standing development practices and engineering constraints |
+| Architect | Technical architecture and domain models |
+| Designer | Visual and interaction design |
+| Developer | Implementation |
+| Code reviewer | Code correctness and engineering quality |
+| product-change-review | Across these roles, judge whether the change addresses the right problem, whether the design fits, and what complexity it adds |
+
+Development guidelines have traditionally helped agents do the work correctly. This skill helps an agent judge whether it is doing the right work in the first place.
 
 ## 1. Understand why the user asked
 
@@ -91,7 +111,18 @@ Take the acceptance perspective again before delivery. Walk the actual workflow 
 | During development · Implement a sufficient change | Look for a restriction to remove, paths to merge or a capability to reuse. Preserve accepted work and fix the mechanism that produces the failure |
 | Before delivery · Verify the outcome and challenge the result | Compare the old and new behavior through the real workflow, including any new steps or side effects |
 
+## Keep review proportionate
+
 For an ordinary defect, style adjustment or small feature, the person making the change can check the affected path directly. A button-label edit calls for checking the wording and the existing action. Major workflows, identities, permissions or data-model changes may justify an independent reviewer. A design report for every small fix, approval for every button or a repository-wide audit for every change would add the very work the method aims to save. For consequential changes, the acceptance decision needs observable results beyond the developer's assurance that the rules were followed.
+
+| When review goes too far | A proportionate response |
+| --- | --- |
+| A design report for every small defect | Let the implementer make a brief check |
+| Owner approval for every button | Use the agreed rules and existing authority |
+| A repository-wide audit for every edit | Follow the business path the edit affects |
+| Refusing a necessary fix for fear of regression | Preserve accepted behavior while correcting the demonstrated fault |
+| Multiple agents on every iteration | Seek independent review when the impact warrants it |
+| More tests just to finish a checklist | Choose a check that can tell whether the user’s goal was met |
 
 ## What a small paired evaluation found
 
